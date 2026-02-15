@@ -39,7 +39,7 @@ This project demonstrates advanced Bash scripting techniques with production-gra
 
 ```bash
 bash task_manager.sh
-
+```
 ---
 
 ## 🧠 DevOps Concepts Demonstrated
